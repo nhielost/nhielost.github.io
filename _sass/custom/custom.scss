@@ -1,0 +1,28 @@
+.site-header {
+    height: 10rem;
+    max-height: 10rem;
+}
+.site-logo {
+    background-position: center;
+    min-height: 8rem;
+}
+@media (max-width: 50rem) {
+    .site-header {
+        height: 3.75rem;
+        max-height: 3.75rem;
+        border-bottom: 1px solid #eeebee;
+    }
+    .site-logo {
+        background-position: left center;
+        min-height: 2.5rem;
+    }
+}
+.view-image {
+    margin: 3rem;
+    text-align: center;
+}
+.inline-image {
+    height: 20px;
+    width: 20px;
+    margin: 0 4px;
+}

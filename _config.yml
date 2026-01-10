@@ -1,0 +1,26 @@
+title: obs-midi-mg
+description: A starter template for a Jeykll site using the Just the Docs theme!
+theme: just-the-docs
+
+url: https://nhielost.github.io
+logo: "/assets/images/logo/obs-midi-mg-256.png"
+favicon_ico: "/assets/images/logo/obs-midi-mg-32.png"
+permalink: ":path/:basename"
+
+aux_links:
+  OBS Forum: https://obsproject.com/forum/threads/obs-midi-mg.158407/
+  Changelog: https://github.com/nhielost/obs-midi-mg/releases
+
+callouts:
+  note:
+    title: Note
+    color: blue
+  notice:
+    title: Notice
+    color: yellow
+  caution:
+    title: Caution
+    color: red
+  tip:
+    title: Tip
+    color: green
